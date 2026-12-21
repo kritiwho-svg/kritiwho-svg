@@ -20,8 +20,8 @@ class KritiSaini:
 
 ## `~/toolbox`
 
-<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github&theme=dark" alt="Python, HTML, CSS, JavaScript, Git, GitHub">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,html,js,n8n&theme=dark" />
+</p>
 
-</div>
