@@ -11,7 +11,7 @@
 class KritiSaini:
     handle    = "kritiwho-svg"
     degree  =  "Electronics & Communication Engineering"
-    University  = "NSUT"
+    university  = "NSUT"
     exploring = ["Web Development", "Python", "DSA"]
 
     def today(self):
