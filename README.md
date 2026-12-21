@@ -10,8 +10,8 @@
 ```python
 class KritiSaini:
     handle    = "kritiwho-svg"
-    studying  = "Electronics & Communication Engineering"
-    campus    = "NSUT"
+    degree  =  "Electronics & Communication Engineering"
+    University  = "NSUT"
     exploring = ["Web Development", "Python", "DSA"]
 
     def today(self):
