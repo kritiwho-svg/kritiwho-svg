@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src=""C:\Users\kriti\Downloads\banner.svg"" alt="Kriti Saini, ECE student at NSUT: web development, Python and DSA" width="100%">
+<img src="" alt="Kriti Saini, ECE student at NSUT: web development, Python and DSA" width="100%">
 
 </div>
 
