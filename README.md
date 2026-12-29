@@ -6,16 +6,7 @@
 
 ## `~/about_me.py`
 
-```python
-class KritiSaini:
-    handle    = "kritiwho-svg"
-    degree  =  "Electronics & Communication Engineering"
-    university  = "NSUT"
-    exploring = ["Web Development", "Python" ,"C++", "DSA"]
 
-    def today(self):
-        return "one more problem, one more commit"
-```
 
 ## `~/toolbox`
 
