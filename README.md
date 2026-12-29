@@ -4,7 +4,6 @@
 <img src="banner.svg" alt="Kriti Saini, ECE student at NSUT: web development, Python and DSA" width="100%">
 </div>
 
-## `~/about_me.py`
 
 
 
